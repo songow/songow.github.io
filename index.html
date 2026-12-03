@@ -1,0 +1,1061 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全裸美体_人体艺术摄影_美体写真作品集</title>
+<meta name="description" content="全裸美体聚焦人体艺术摄影与美体写真创作，收录摄影作品集、创作者访谈、拍摄技法解析与展览资讯，适合人体摄影爱好者与艺术创作者参考。">
+<meta name="keywords" content="人体艺术摄影,美体写真,人体写真作品,摄影创作技法,艺术展览资讯">
+<style>
+:root{
+  --bg:#0f0d12;
+  --bg-soft:#17141c;
+  --panel:#1d1923;
+  --panel-2:#241f2c;
+  --line:#332c3d;
+  --line-soft:#2a2433;
+  --text:#ece7f1;
+  --text-dim:#a99fb6;
+  --text-mute:#7d7389;
+  --accent:#c9a3e0;
+  --accent-2:#e0b48c;
+  --accent-deep:#8a63a8;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.45);
+  --head-h:64px;
+  --bar-h:38px;
+  --max:1360px;
+  --gap:26px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:radial-gradient(1200px 600px at 80% -10%,#2a2033 0%,transparent 60%),var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+
+/* ---------- 吸顶公告条 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#3a2a49,#2a1f36 55%,#3a2a49);
+  border-bottom:1px solid var(--line);
+  height:var(--bar-h);
+  display:flex;align-items:center;
+  font-size:13px;
+}
+.topbar .wrap{
+  max-width:var(--max);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:12px;overflow:hidden;
+}
+.topbar .tag{
+  flex:0 0 auto;background:var(--accent);color:#231b2c;font-weight:700;
+  font-size:11px;letter-spacing:.08em;padding:2px 8px;border-radius:999px;
+}
+.topbar .tk-text{
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#e7dcf0;
+}
+.topbar .tk-text b{color:var(--accent-2);font-weight:600}
+
+/* ---------- 页头 ---------- */
+.header{
+  position:sticky;top:var(--bar-h);z-index:55;
+  background:rgba(15,13,18,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  height:var(--head-h);
+}
+.header .wrap{
+  max-width:var(--max);margin:0 auto;padding:0 20px;height:100%;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-mark{width:34px;height:34px;flex:0 0 auto}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:.04em;white-space:nowrap}
+.brand-name span{color:var(--accent)}
+.nav{display:flex;align-items:center;gap:4px;flex:1 1 auto;overflow:hidden}
+.nav a{
+  font-size:14px;color:var(--text-dim);padding:7px 11px;border-radius:8px;
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--text);background:var(--panel-2);outline:none}
+.nav a.active{color:var(--accent);background:rgba(201,163,224,.1)}
+.head-actions{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border-radius:999px;font-size:13.5px;font-weight:600;
+  padding:8px 17px;border:1px solid transparent;cursor:pointer;transition:.18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--accent),var(--accent-deep));color:#1a1420}
+.btn-primary:hover{filter:brightness(1.12)}
+.btn-ghost{border-color:var(--line);color:var(--text-dim);background:transparent}
+.btn-ghost:hover{border-color:var(--accent-deep);color:var(--text)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---------- 布局 ---------- */
+.container{max-width:var(--max);margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;
+  grid-template-columns:200px minmax(0,1fr) 288px;
+  gap:var(--gap);
+  align-items:start;
+  padding:32px 0 60px;
+}
+section[id],div[id]{scroll-margin-top:calc(var(--bar-h) + var(--head-h) + 16px)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(700px 380px at 78% 20%,rgba(201,163,224,.16),transparent 65%),
+    radial-gradient(600px 400px at 12% 90%,rgba(224,180,140,.10),transparent 70%),
+    #131019;
+}
+.hero .wrap{
+  max-width:var(--max);margin:0 auto;padding:60px 20px 66px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:52px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.16em;color:var(--accent);
+  border:1px solid rgba(201,163,224,.35);border-radius:999px;
+  padding:5px 14px;margin-bottom:20px;
+}
+.hero-eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-size:clamp(34px,4.4vw,54px);
+  letter-spacing:.02em;line-height:1.16;margin-bottom:18px;
+  background:linear-gradient(100deg,#fff 10%,#e3cdf2 55%,#e0b48c 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{font-size:15.5px;color:var(--text-dim);max-width:520px;margin-bottom:26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats b{font-size:22px;color:var(--accent-2);font-weight:800;line-height:1.2}
+.hero-stats small{font-size:12.5px;color:var(--text-mute);letter-spacing:.05em}
+.hero-art{position:relative;display:flex;justify-content:center}
+.hero-art svg{width:100%;max-width:400px;height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.5))}
+
+/* ---------- 左频道栏 ---------- */
+.sidebar-left{position:sticky;top:calc(var(--bar-h) + var(--head-h) + 20px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px;
+  margin-bottom:20px;
+}
+.panel-title{
+  font-size:12.5px;letter-spacing:.14em;color:var(--text-mute);
+  text-transform:uppercase;margin-bottom:14px;font-weight:700;
+}
+.chan-list{display:flex;flex-direction:column;gap:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:14px;color:var(--text-dim);padding:8px 10px;border-radius:8px;transition:.16s;
+}
+.chan-list a:hover,.chan-list a:focus-visible{background:var(--panel-2);color:var(--text);outline:none}
+.chan-list a .n{font-size:11.5px;color:var(--text-mute);font-variant-numeric:tabular-nums}
+.chan-list a.active{background:rgba(201,163,224,.12);color:var(--accent);font-weight:600}
+
+/* ---------- 主内容通用 ---------- */
+.main{min-width:0}
+.block{margin-bottom:52px}
+.block-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+  margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--line-soft);
+}
+.block-head h2{font-size:21px;letter-spacing:.02em}
+.block-head .sub{font-size:13px;color:var(--text-mute);padding-bottom:3px}
+.block-head .sub a{color:var(--accent);font-weight:600}
+.block-head .sub a:hover{text-decoration:underline}
+
+/* 领域概览 */
+.overview{
+  background:linear-gradient(160deg,var(--panel),#191521);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;
+}
+.overview p{color:var(--text-dim);font-size:14.5px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--accent-2);font-weight:600}
+
+/* 卡片网格 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:20px;
+}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:var(--accent-deep);transform:translateY(-3px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:10px;left:10px;
+  background:rgba(15,13,18,.82);backdrop-filter:blur(6px);
+  color:var(--accent);font-size:11.5px;font-weight:700;
+  padding:3px 9px;border-radius:999px;border:1px solid rgba(201,163,224,.3);
+}
+.card-body{padding:15px 16px 17px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;line-height:1.4}
+.card-desc{font-size:13px;color:var(--text-dim);line-height:1.65;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11.5px;color:var(--text-mute);background:var(--panel-2);
+  border:1px solid var(--line-soft);padding:2px 8px;border-radius:6px;
+}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:12px;color:var(--text-mute);border-top:1px solid var(--line-soft);
+  padding-top:10px;margin-top:2px;
+}
+.card-meta .score{color:var(--accent-2);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 动态列表 */
+.updates{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-item{
+  display:flex;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line-soft);
+  align-items:baseline;transition:.16s;
+}
+.update-item:last-child{border-bottom:none}
+.update-item:hover{background:var(--panel-2)}
+.update-time{
+  flex:0 0 74px;font-size:12px;color:var(--text-mute);
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;
+}
+.update-main{flex:1 1 auto;min-width:0}
+.update-main b{color:var(--text);font-weight:600;font-size:14px}
+.update-main span{color:var(--text-dim);font-size:13px}
+.update-item .dot{
+  flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:var(--accent-deep);
+  align-self:center;
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat-item{
+  display:flex;flex-direction:column;gap:5px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 14px;transition:.18s;
+}
+.cat-item:hover{border-color:var(--accent-deep);background:var(--panel-2)}
+.cat-item b{font-size:14.5px}
+.cat-item small{font-size:11.5px;color:var(--text-mute)}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 32px;
+}
+.article h3{font-size:17px;margin:26px 0 10px;color:var(--accent-2);letter-spacing:.01em}
+.article h3:first-of-type{margin-top:6px}
+.article p{color:var(--text-dim);font-size:14.5px}
+.article ul{margin:0 0 14px;padding-left:0}
+.article ul li{
+  position:relative;padding-left:20px;color:var(--text-dim);font-size:14.5px;margin-bottom:8px;
+}
+.article ul li::before{
+  content:"";position:absolute;left:4px;top:11px;
+  width:6px;height:6px;border-radius:2px;background:var(--accent-deep);
+}
+.article ul li b{color:var(--text);font-weight:600}
+
+/* 体验指南 步骤 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;position:relative;
+}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:28px;height:28px;border-radius:8px;font-size:13px;font-weight:800;
+  background:rgba(201,163,224,.14);color:var(--accent);margin-bottom:12px;
+}
+.step h4{font-size:14.5px;margin-bottom:7px}
+.step p{font-size:13px;color:var(--text-dim);margin:0}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 18px;transition:.18s;
+}
+.faq details[open]{border-color:var(--accent-deep);background:var(--panel-2)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:14px 0;font-size:14.5px;font-weight:600;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:18px;color:var(--accent);font-weight:400;transition:.2s;flex:0 0 auto;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 0 15px;color:var(--text-dim);font-size:13.5px;line-height:1.8}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:15px 16px;
+}
+.comment-top{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#241f2c;
+}
+.comment-top .name{font-size:13px;font-weight:600;color:var(--text)}
+.comment-top .time{margin-left:auto;font-size:11.5px;color:var(--text-mute)}
+.comment p{font-size:13px;color:var(--text-dim);margin:0;line-height:1.7}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news-item{
+  display:flex;gap:16px;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:14px;transition:.18s;align-items:flex-start;
+}
+.news-item:hover{border-color:var(--accent-deep)}
+.news-item img{
+  width:112px;height:80px;object-fit:cover;border-radius:8px;flex:0 0 auto;
+}
+.news-body{min-width:0}
+.news-body h4{font-size:14.5px;margin-bottom:5px}
+.news-body h4:hover{color:var(--accent)}
+.news-date{font-size:11.5px;color:var(--text-mute);margin-bottom:5px;letter-spacing:.02em}
+.news-body p{font-size:12.5px;color:var(--text-dim);margin:0;line-height:1.65}
+
+/* 相关推荐 标签索引 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:10px}
+.rec-tags a{
+  font-size:13.5px;padding:9px 16px;border-radius:999px;
+  background:var(--panel);border:1px solid var(--line);color:var(--text-dim);
+  transition:.18s;
+}
+.rec-tags a:hover{border-color:var(--accent);color:var(--accent);background:rgba(201,163,224,.08)}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-item{
+  display:flex;align-items:center;gap:14px;padding:13px 18px;
+  border-bottom:1px solid var(--line-soft);transition:.16s;
+}
+.rank-item:last-child{border-bottom:none}
+.rank-item:hover{background:var(--panel-2)}
+.rank-no{
+  flex:0 0 24px;font-size:15px;font-weight:800;font-style:italic;
+  color:var(--text-mute);font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rank-no{color:#e0b48c}
+.rank-item:nth-child(2) .rank-no{color:#c9a3e0}
+.rank-item:nth-child(3) .rank-no{color:#a99fb6}
+.rank-name{flex:1 1 auto;font-size:14px;font-weight:600;min-width:0}
+.rank-name small{display:block;font-weight:400;font-size:12px;color:var(--text-mute)}
+.rank-val{font-size:12.5px;color:var(--accent-2);font-variant-numeric:tabular-nums;flex:0 0 auto}
+
+/* 右辅助栏 */
+.sidebar-right{position:sticky;top:calc(var(--bar-h) + var(--head-h) + 20px)}
+.side-head{
+  font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--text);
+  margin-bottom:12px;display:flex;align-items:center;gap:8px;
+}
+.side-head::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px}
+.hot-list{display:flex;flex-direction:column;gap:2px}
+.hot-list a{
+  display:flex;gap:10px;padding:8px 6px;border-radius:7px;font-size:13.5px;
+  color:var(--text-dim);transition:.16s;align-items:flex-start;
+}
+.hot-list a:hover{background:var(--panel-2);color:var(--text)}
+.hot-list i{
+  flex:0 0 auto;font-style:normal;font-size:12px;font-weight:800;color:var(--text-mute);
+  width:16px;font-variant-numeric:tabular-nums;line-height:1.7;
+}
+.hot-list a:nth-child(-n+3) i{color:var(--accent)}
+.mini-news{display:flex;flex-direction:column;gap:12px}
+.mini-news a{display:flex;gap:10px;align-items:flex-start}
+.mini-news img{width:56px;height:56px;border-radius:8px;object-fit:cover;flex:0 0 auto}
+.mini-news .t{font-size:13px;color:var(--text-dim);line-height:1.55}
+.mini-news .t:hover{color:var(--accent)}
+.mini-news .d{font-size:11px;color:var(--text-mute);margin-top:2px}
+
+/* 页尾 */
+.footer{
+  border-top:1px solid var(--line);background:#0b0a0e;margin-top:20px;
+}
+.footer .wrap{max-width:var(--max);margin:0 auto;padding:48px 20px 30px}
+.footer-grid{
+  display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:36px;
+  padding-bottom:34px;border-bottom:1px solid var(--line-soft);
+}
+.footer-brand .brand{margin-bottom:14px}
+.footer-brand p{font-size:13px;color:var(--text-mute);max-width:300px;margin:0}
+.foot-col h5{font-size:12.5px;letter-spacing:.1em;color:var(--text);margin-bottom:14px;font-weight:700}
+.foot-col ul{display:flex;flex-direction:column;gap:9px}
+.foot-col a{font-size:13px;color:var(--text-mute);transition:.16s}
+.foot-col a:hover{color:var(--accent)}
+.footer-bottom{
+  padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+  font-size:12px;color:var(--text-mute);
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1180px){
+  .layout{grid-template-columns:180px minmax(0,1fr) 250px;gap:20px}
+  .hero .wrap{gap:34px}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 260px}
+  .sidebar-left{position:static;grid-column:1 / -1;order:-1}
+  .sidebar-left .panel{margin-bottom:16px}
+  .chan-list{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .chan-list a{padding:6px 12px;background:var(--panel-2);border-radius:999px}
+  .chan-list a .n{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:30px;padding:44px 20px 50px}
+  .hero-art{order:-1;max-width:300px;margin:0 auto}
+  .cat-grid{grid-template-columns:repeat(4,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media (max-width:740px){
+  :root{--head-h:58px;--bar-h:34px;--gap:16px}
+  .header .wrap{gap:12px}
+  .nav{display:none}
+  .brand-name{font-size:16px}
+  .head-actions .btn-ghost{display:none}
+  .head-actions .btn-primary{padding:7px 14px;font-size:13px}
+  .layout{grid-template-columns:1fr;padding:20px 0 40px}
+  .sidebar-right{position:static;order:2}
+  .main{order:1}
+  .hero h1{font-size:32px}
+  .hero-lead{font-size:14.5px}
+  .hero-stats{gap:22px}
+  .history{display:none}
+  .block{margin-bottom:40px}
+  .block-head{flex-direction:column;align-items:flex-start;gap:6px}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .article{padding:22px 18px}
+  .overview{padding:20px 18px}
+  .card-grid{grid-template-columns:1fr;gap:16px}
+  .comments{grid-template-columns:1fr}
+  .update-item{flex-wrap:wrap;gap:4px 12px}
+  .update-time{flex:0 0 100%}
+  .news-item img{width:84px;height:64px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:22px}
+  .footer-brand{grid-column:1 / -1}
+  .topbar .wrap{padding:0 14px}
+  .container{padding:0 14px}
+}
+@media (max-width:380px){
+  .cat-grid{grid-template-columns:1fr}
+  .hero-cta{flex-direction:column;align-items:stretch}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="tag">更新</span>
+    <span class="tk-text">本周新增 <b>11 组人体艺术写真作品集</b> · 「光与肌肤」冬季特展 12 月 18 日开展 · 摄影师林砚舟技法专栏连载第 6 期上线</span>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="全裸美体 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="bm" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#c9a3e0"/>
+            <stop offset="1" stop-color="#e0b48c"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="url(#bm)" stroke-width="1.6"/>
+        <path d="M20 9c5.5 3.6 8.6 8.4 8.6 13.4 0 4.4-3.8 8-8.6 8s-8.6-3.6-8.6-8C11.4 17.4 14.5 12.6 20 9z" fill="none" stroke="url(#bm)" stroke-width="1.5"/>
+        <circle cx="20" cy="20.4" r="3.4" fill="url(#bm)" opacity=".85"/>
+      </svg>
+      <span class="brand-name">全裸<span>美体</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#overview" class="active">领域概览</a>
+      <a href="#featured">精选作品</a>
+      <a href="#updates">最新动态</a>
+      <a href="#categories">分类</a>
+      <a href="#deepdive">深度解析</a>
+      <a href="#guide">体验指南</a>
+      <a href="#faq">问答</a>
+      <a href="#comments">评论</a>
+    </nav>
+    <div class="head-actions">
+      <a href="#featured" class="btn btn-ghost">作品集</a>
+      <a href="#news" class="btn btn-primary">看资讯</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-text">
+      <span class="hero-eyebrow">人体艺术摄影 · 美体写真</span>
+      <h1>全裸美体</h1>
+      <p class="hero-lead">以人体线条、光影与肌肤质感为核心的艺术摄影专题。收录摄影作品集、创作者访谈、布光与构图技法解析，以及展览与出版动态，供人体摄影爱好者与创作者研读参考。</p>
+      <div class="hero-cta">
+        <a href="#featured" class="btn btn-primary">浏览精选作品集</a>
+        <a href="#deepdive" class="btn btn-ghost">读拍摄技法解析</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>428</b><small>收录作品集</small></div>
+        <div><b>96</b><small>创作者档案</small></div>
+        <div><b>17</b><small>在展专题</small></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 400" role="img">
+        <defs>
+          <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#c9a3e0" stop-opacity=".85"/>
+            <stop offset="1" stop-color="#e0b48c" stop-opacity=".55"/>
+          </linearGradient>
+          <radialGradient id="hg2" cx=".5" cy=".4" r=".6">
+            <stop offset="0" stop-color="#c9a3e0" stop-opacity=".28"/>
+            <stop offset="1" stop-color="#c9a3e0" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="200" cy="180" r="150" fill="url(#hg2)"/>
+        <circle cx="200" cy="180" r="132" fill="none" stroke="#3a3145" stroke-width="1"/>
+        <circle cx="200" cy="180" r="104" fill="none" stroke="#332c3d" stroke-width="1" stroke-dasharray="3 7"/>
+        <!-- 抽象人体轮廓曲线 -->
+        <path d="M200 78c-18 26-30 52-30 82 0 22 8 38 14 58 7 24 4 52-6 76" fill="none" stroke="url(#hg1)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M200 78c18 26 30 52 30 82 0 22-8 38-14 58-7 24-4 52 6 76" fill="none" stroke="url(#hg1)" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+        <path d="M200 96v250" stroke="#4a3f58" stroke-width="1" stroke-dasharray="2 8"/>
+        <ellipse cx="200" cy="84" rx="19" ry="23" fill="none" stroke="url(#hg1)" stroke-width="2"/>
+        <path d="M118 214c26-10 50-6 68 8M282 214c-26-10-50-6-68 8" fill="none" stroke="#5a4b6b" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="200" cy="180" r="7" fill="url(#hg1)"/>
+        <circle cx="200" cy="180" r="17" fill="none" stroke="#c9a3e0" stroke-opacity=".45" stroke-width="1"/>
+        <circle cx="88" cy="120" r="3" fill="#e0b48c" opacity=".8"/>
+        <circle cx="322" cy="256" r="2.4" fill="#c9a3e0" opacity=".8"/>
+        <circle cx="300" cy="96" r="2" fill="#c9a3e0" opacity=".55"/>
+        <circle cx="104" cy="300" r="2.2" fill="#e0b48c" opacity=".6"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="sidebar-left">
+      <div class="panel">
+        <div class="panel-title">频道索引</div>
+        <nav class="chan-list" aria-label="频道索引">
+          <a href="#overview" class="active">领域概览<span class="n">01</span></a>
+          <a href="#featured">精选作品集<span class="n">02</span></a>
+          <a href="#updates">最新更新<span class="n">03</span></a>
+          <a href="#categories">题材分类<span class="n">04</span></a>
+          <a href="#deepdive">布光与构图解析<span class="n">05</span></a>
+          <a href="#guide">观看与收藏路径<span class="n">06</span></a>
+          <a href="#faq">常见问题<span class="n">07</span></a>
+          <a href="#comments">观者评论<span class="n">08</span></a>
+          <a href="#news">行业资讯<span class="n">09</span></a>
+          <a href="#ranking">作品榜单<span class="n">10</span></a>
+          <a href="#related">延伸方向<span class="n">11</span></a>
+        </nav>
+      </div>
+      <div class="panel">
+        <div class="panel-title">本期专题</div>
+        <p style="font-size:13px;color:var(--text-dim);margin:0">「肌肤与光的边界」冬季专题，聚焦低照度环境下的轮廓塑形与色调处理，收录 9 组实拍案例。</p>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main">
+
+      <!-- 1 领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>人体艺术摄影与美体写真概览</h2>
+          <div class="sub"><a href="#categories">按题材浏览 →</a></div>
+        </div>
+        <div class="overview">
+          <p>全裸美体指向的是以人体本身为表现主体的艺术摄影方向，核心不在记录，而在线条、体块、肌肤质感与光线关系的重构。当前这一领域大致分为几条路径：<strong>光影塑形类</strong>强调单侧硬光与深阴影塑造体块；<strong>环境人体类</strong>把身体置于废墟、水面、沙丘等场景中形成对照；<strong>抽象局部类</strong>只取肩颈、腰背、手部等局部，接近雕塑语言；<strong>纪实人体类</strong>保留真实皮肤纹理与不完美，弱化修饰。</p>
+          <p>近两年值得关注的是低饱和冷调回潮与胶片颗粒的重新流行，很多创作者从高对比黑金风格转向灰绿、暖灰的柔和层次。同时，作品集的呈现方式也在变化：从单张大图转向 8 至 15 张的组照叙事，强调同一光位下的连续变化。观看这类作品时，判断维度通常落在光位是否统一、肌肤高光是否有层次、姿态是否符合身体力学，而非单纯的人体比例。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选作品集 -->
+      <section class="block" id="featured">
+        <div class="block-head">
+          <h2>精选作品集推荐</h2>
+          <div class="sub">6 组近期可查阅的组照</div>
+        </div>
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-thumb">
+              <span class="card-badge">光影塑形</span>
+              <img src="https://picsum.photos/seed/guangying-su44/400/300" width="400" height="300" loading="lazy" alt="单侧硬光下的人体轮廓塑形组照封面">
+            </div>
+            <div class="card-body">
+              <h3>《侧光边界》林砚舟组照</h3>
+              <p class="card-desc">12 张同光位连续拍摄，用一盏 45 度侧硬光贯穿全组，重点呈现腰线与肩胛骨在明暗交界处的过渡，是学习单灯塑形的范本。</p>
+              <div class="tag-row"><span class="tag">单灯布光</span><span class="tag">明暗交界</span><span class="tag">黑白</span></div>
+              <div class="card-meta"><span>更新 12-01</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <span class="card-badge">环境人体</span>
+              <img src="https://picsum.photos/seed/shuimian-ren51/400/300" width="400" height="300" loading="lazy" alt="水面反射环境中的人体摄影组照封面">
+            </div>
+            <div class="card-body">
+              <h3>《水面之下》沈栀环境人体集</h3>
+              <p class="card-desc">在浅水与反光板组合下完成的 9 张作品，水波折射把身体切割成不规则色块，讨论的是介质介入后形体的可读性变化。</p>
+              <div class="tag-row"><span class="tag">水面反射</span><span class="tag">介质实验</span><span class="tag">冷调</span></div>
+              <div class="card-meta"><span>更新 11-28</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <span class="card-badge">抽象局部</span>
+              <img src="https://picsum.photos/seed/jubu-diaosu27/400/300" width="400" height="300" loading="lazy" alt="肩颈局部特写人体抽象摄影封面">
+            </div>
+            <div class="card-body">
+              <h3>《肩线与锁骨》周砚局部特写</h3>
+              <p class="card-desc">只取肩颈与锁骨区域，用 105mm 微距压缩空间，接近石雕的体块感。全组 8 张，适合研究局部取景与截断位置的选择。</p>
+              <div class="tag-row"><span class="tag">局部取景</span><span class="tag">微距</span><span class="tag">雕塑感</span></div>
+              <div class="card-meta"><span>更新 11-25</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <span class="card-badge">纪实人体</span>
+              <img src="https://picsum.photos/seed/jishi-pifu63/400/300" width="400" height="300" loading="lazy" alt="保留皮肤纹理的纪实风格人体摄影封面">
+            </div>
+            <div class="card-body">
+              <h3>《不修饰的皮肤》苏黎纪实系列</h3>
+              <p class="card-desc">刻意保留毛孔、疤痕与晒痕的 15 张纪实作品，用柔和窗光替代影棚灯，提出「真实肌理是否也是一种美感」的讨论。</p>
+              <div class="tag-row"><span class="tag">自然光</span><span class="tag">皮肤肌理</span><span class="tag">纪实</span></div>
+              <div class="card-meta"><span>更新 11-22</span><span class="score">9.0</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <span class="card-badge">胶片</span>
+              <img src="https://picsum.photos/seed/jiaopian-keli88/400/300" width="400" height="300" loading="lazy" alt="胶片颗粒质感人体摄影组照封面">
+            </div>
+            <div class="card-body">
+              <h3>《颗粒与体温》何岸中画幅胶片集</h3>
+              <p class="card-desc">用 120 中画幅胶片拍摄的 10 张作品，颗粒感与暖灰肤色共同构成柔和层次，适合研究胶片宽容度在肌肤高光上的表现。</p>
+              <div class="tag-row"><span class="tag">中画幅</span><span class="tag">颗粒质感</span><span class="tag">暖灰调</span></div>
+              <div class="card-meta"><span>更新 11-19</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <span class="card-badge">姿态研究</span>
+              <img src="https://picsum.photos/seed/zitai-gouzao35/400/300" width="400" height="300" loading="lazy" alt="身体力学姿态研究人体摄影封面">
+            </div>
+            <div class="card-body">
+              <h3>《重心与曲线》秦屿姿态研究</h3>
+              <p class="card-desc">围绕重心转移拍摄的 11 张对比图，同一模特在站立、倚靠、悬吊三种状态下身体曲线的变化，对指导姿态调度很实用。</p>
+              <div class="tag-row"><span class="tag">姿态调度</span><span class="tag">身体力学</span><span class="tag">对比</span></div>
+              <div class="card-meta"><span>更新 11-15</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2>最新更新与拍摄动态</h2>
+          <div class="sub">12 月首周</div>
+        </div>
+        <div class="updates">
+          <div class="update-item"><span class="update-time">12-03</span><div class="update-main"><b>《侧光边界》</b> <span>新增第 13 张补拍，附林砚舟的灯位手记。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">12-02</span><div class="update-main"><b>「光与肌肤」冬季特展</b> <span>公布参展名单，共 24 位创作者、86 幅作品。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">12-01</span><div class="update-main"><b>布光技法专栏</b> <span>第 6 期上线，主题为「反光板在人体高光控制中的作用」。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">11-30</span><div class="update-main"><b>《水面之下》</b> <span>沈栀补充拍摄花絮，说明浅水拍摄的安全与温控措施。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">11-29</span><div class="update-main"><b>创作者档案</b> <span>新增摄影师何岸、秦屿两人的器材与工作流条目。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">11-28</span><div class="update-main"><b>《不修饰的皮肤》</b> <span>评论区引发关于肌理修饰边界的讨论，已整理为专题。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">11-26</span><div class="update-main"><b>抽象局部专题</b> <span>新增 4 组局部取景作品，取景范围集中在背线与手部。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">11-24</span><div class="update-main"><b>姿态研究工作坊</b> <span>公布 12 月 20 日线下场次安排，限额 18 人。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">11-21</span><div class="update-main"><b>《颗粒与体温》</b> <span>补充扫描样张，可对比胶片与数码在肤色过渡上的差异。</span></div><span class="dot"></span></div>
+          <div class="update-item"><span class="update-time">11-18</span><div class="update-main"><b>年度作品集索引</b> <span>开放 2026 年度索引预登记，按光位与题材双维度归类。</span></div><span class="dot"></span></div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="categories">
+        <div class="block-head">
+          <h2>按题材与技法分类</h2>
+          <div class="sub">8 个方向</div>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#featured"><b>光影塑形</b><small>单灯硬光 · 体块</small></a>
+          <a class="cat-item" href="#featured"><b>环境人体</b><small>场景 · 介质介入</small></a>
+          <a class="cat-item" href="#featured"><b>抽象局部</b><small>特写 · 截断取景</small></a>
+          <a class="cat-item" href="#featured"><b>纪实人体</b><small>自然光 · 真实肌理</small></a>
+          <a class="cat-item" href="#featured"><b>胶片拍摄</b><small>中画幅 · 颗粒</small></a>
+          <a class="cat-item" href="#guide"><b>姿态调度</b><small>重心 · 曲线对比</small></a>
+          <a class="cat-item" href="#deepdive"><b>布光技法</b><small>灯位 · 高光控制</small></a>
+          <a class="cat-item" href="#news"><b>展览与出版</b><small>特展 · 画册</small></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deepdive">
+        <div class="block-head">
+          <h2>深度解析：光位、肌理与形体可读性</h2>
+        </div>
+        <div class="article">
+          <p>同一具身体在不同光位下会呈现完全不同的可读性。理解这一点，比记住任何参数都更重要。</p>
+
+          <h3>一、单侧硬光与明暗交界线</h3>
+          <p>单侧硬光是塑形类作品最常用的方案，核心变量是光源与身体轴线的夹角。夹角过小，明暗过渡被压缩，体块显得扁平；夹角过大，暗部吞掉细节，曲线断裂。实践经验是落在 40 至 55 度之间，让人体最饱满的部位正好处于明暗交界线上。</p>
+          <ul>
+            <li><b>腰线与肋骨：</b>交界线沿脊柱侧移 3 至 5 厘米，最能读出呼吸起伏。</li>
+            <li><b>肩胛与背部：</b>光源略高于肩线，避免肩胛骨下缘陷入全黑。</li>
+            <li><b>腿部曲线：</b>硬光容易在膝盖处产生高光断点，可用柔光布局部过渡。</li>
+          </ul>
+
+          <h3>二、柔光与肌肤高光层次</h3>
+          <p>柔光的价值不在于「好看」，而在于把高光从点扩展为面，让肌肤的过渡更连续。大面积柔光箱配合反光板，可以把肩部到手臂的高光连成一条不断裂的亮带。判断柔光是否到位，可以看高光边缘是否出现生硬的亮斑——那是光源面积不足或距离过近的信号。</p>
+          <ul>
+            <li><b>反光板位置：</b>放在暗侧下方，补足下颌与锁骨阴影。</li>
+            <li><b>色温统一：</b>混用日光与影棚灯会让肤色分层，需统一或明确制造对比。</li>
+          </ul>
+
+          <h3>三、环境人体的介质变量</h3>
+          <p>把身体放进水面、雾、玻璃背后的作品，关键变量从光位变成了介质。水波会随机切割形体，制造不可复现的色块；雾把轮廓软化，强调氛围而非结构；玻璃反光则形成前后两个身体。这类作品的可读性依赖于介质的可控程度，拍摄前需要明确「介质的随机性是否服务于主题」。</p>
+
+          <h3>四、抽象局部与截断位置</h3>
+          <p>只拍局部的作品，成败几乎全在截断位置。截断在关节处容易显得断裂，截断在肌肉中段则保留体块的完整感。肩颈局部的经典处理是把锁骨作为视觉轴线，让画面形成一条横斜的亮线。手部与背线的局部则更依赖皮肤纹理本身的质感。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>观看与收藏路径</h2>
+          <div class="sub">从哪类作品开始看</div>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="num">01</span>
+            <h4>先看光影塑形类</h4>
+            <p>结构最清晰，明暗关系直接可读。从《侧光边界》这类同光位组照入手，能快速建立对体块与交界线的判断力。</p>
+          </div>
+          <div class="step">
+            <span class="num">02</span>
+            <h4>再看抽象局部</h4>
+            <p>局部作品信息密度低，适合在建立整体感之后看，重点比较截断位置的选择，理解取景如何改变形体语义。</p>
+          </div>
+          <div class="step">
+            <span class="num">03</span>
+            <h4>判断是否值得细读</h4>
+            <p>看一组作品是否统一光位、是否有连续叙事。若 10 张里光位反复跳变且无明确意图，多为拼凑而非组照。</p>
+          </div>
+          <div class="step">
+            <span class="num">04</span>
+            <h4>横向比较同类</h4>
+            <p>同题材作品放在一起看，比高光层次、肤色过渡与姿态自然度。三组以上对比，差异会非常明显。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2>常见问题</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>人体艺术摄影和普通人体写真有什么区别？</summary>
+            <div class="ans">核心区别在表达目的。艺术摄影以形体、光影与质感为表现对象，画面服务于形式语言；普通写真更侧重记录人物状态与形象。判断时可以看作品是否在光位、构图、取景上有明确设计意图。</div>
+          </details>
+          <details>
+            <summary>第一次接触这类作品，从哪组开始看比较好？</summary>
+            <div class="ans">建议从光影塑形类的同光位组照开始，例如《侧光边界》。这类作品明暗关系直接，容易读出体块的转折，建立基础判断后再看抽象局部和环境人体，理解门槛会低很多。</div>
+          </details>
+          <details>
+            <summary>单灯硬光和柔光箱拍出来差别在哪？</summary>
+            <div class="ans">单灯硬光的明暗交界线锐利，体块感强，但暗部细节容易丢失；柔光箱把高光从点扩成面，肌肤过渡连续，结构感相对弱。选择取决于你想强调形体结构还是皮肤质感。</div>
+          </details>
+          <details>
+            <summary>这类作品集一般多久更新一次？</summary>
+            <div class="ans">成熟创作者通常按组照节奏更新，一组 8 至 15 张，周期在 1 至 3 个月。短期高频更新的多为单张练习，组照叙事完整性往往不足，观看时可以留意更新节奏与组照数量是否匹配。</div>
+          </details>
+          <details>
+            <summary>怎么判断一组人体作品的光位是否统一？</summary>
+            <div class="ans">看高光位置是否在同一侧、阴影方向是否一致、明暗交界的角度是否稳定。若同一组里高光左右横跳而无场景理由，基本可以判断为不同场次拼合，而非有设计的组照。</div>
+          </details>
+          <details>
+            <summary>纪实人体为什么强调保留皮肤瑕疵？</summary>
+            <div class="ans">保留毛孔、疤痕与晒痕，是把身体当作真实对象而非理想化符号。这类作品通常配合柔和自然光，弱化戏剧性，让观者注意力落在肌理本身，讨论的是「真实是否也构成美感」。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>观者评论</h2>
+          <div class="sub">近期 15 条</div>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c9a3e0">林</span><span class="name">林间雾</span><span class="time">12-03</span></div><p>《侧光边界》第 13 张补拍的灯位手记很有用，终于明白为什么自己拍的腰线总是糊成一片。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#e0b48c">沈</span><span class="name">沈舟不系</span><span class="time">12-03</span></div><p>水面那组看第二遍才注意到折射把身体切成了色块，这个介质思路值得试，就是温控确实麻烦。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#a99fb6">周</span><span class="name">周砚的取景框</span><span class="time">12-02</span></div><p>肩颈局部那组截断位置选得稳，锁骨当轴线的做法我抄了，出片结构感立刻不一样。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#8a63a8">苏</span><span class="name">苏黎胶片</span><span class="time">12-02</span></div><p>保留肌理那组我持中性态度，真实感是有了，但部分画面的光线太平，缺少视觉落点。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c9a3e0">何</span><span class="name">何岸中画幅</span><span class="time">12-01</span></div><p>120 胶片的宽容度确实适合拍肤色高光，这篇对比样张放得很实在，没有过度吹胶片。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#e0b48c">秦</span><span class="name">秦屿拍姿态</span><span class="time">12-01</span></div><p>重心转移那组对比图信息量很大，悬吊状态下的曲线变化是我之前完全没注意到的。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#a99fb6">顾</span><span class="name">顾北的暗房</span><span class="time">11-30</span></div><p>冬季特展的参展名单里有一半没听过，正好补课。24 位创作者 86 幅，规模比去年大不少。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c9a3e0">白</span><span class="name">白墙影棚</span><span class="time">11-29</span></div><p>反光板那期专栏讲得清楚，暗侧下方补光这点我试了两组，下颌阴影确实干净了。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#8a63a8">唐</span><span class="name">唐突的观者</span><span class="time">11-29</span></div><p>不太懂技术，单纯看作品。柔光那组的肤色很舒服，硬光的有点太冲，个人偏好。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#e0b48c">夏</span><span class="name">夏至未满</span><span class="time">11-28</span></div><p>关于肌理修饰的边界讨论挺有意思，我觉得适度修饰和完全保留之间应该还有空间。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#a99fb6">陆</span><span class="name">陆沉拍照</span><span class="time">11-27</span></div><p>抽象局部那组新增的背线作品，颗粒感和皮肤纹理结合得很好，取景范围也克制。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c9a3e0">许</span><span class="name">许一川</span><span class="time">11-26</span></div><p>姿态工作坊限额 18 人，报名页面还没开就有人问了。希望别只讲理论，多点实拍。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#8a63a8">韩</span><span class="name">韩叙</span><span class="time">11-25</span></div><p>组照和单张的区别，看多了就懂了。光位反复跳的那种，确实一眼能看出来是拼的。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#e0b48c">叶</span><span class="name">叶落无声</span><span class="time">11-24</span></div><p>冷调回潮这点我同意，最近看到的作品灰绿和暖灰明显变多，高对比黑金少了很多。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#a99fb6">钱</span><span class="name">钱塘观潮</span><span class="time">11-23</span></div><p>年度索引按光位和题材双维度归类这个设计不错，找同类作品比翻标签页快多了。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>展览与出版资讯</h2>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zhanlan-dongji12/600/400" width="600" height="400" loading="lazy" alt="光与肌肤冬季特展现场布展照片">
+            <div class="news-body">
+              <div class="news-date">2026-12-02</div>
+              <h4>「光与肌肤」冬季特展公布 24 位参展创作者</h4>
+              <p>共展出 86 幅作品，按光影塑形、环境人体、抽象局部三个单元分区，展期自 12 月 18 日至次年 1 月 20 日。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/huace-jiaopian08/600/400" width="600" height="400" loading="lazy" alt="中画幅胶片人体摄影画册内页">
+            <div class="news-body">
+              <div class="news-date">2026-11-28</div>
+              <h4>《颗粒与体温》画册开放预售，收录 60 张中画幅作品</h4>
+              <p>何岸首本个人画册，附拍摄手记与灯位图示，印刷采用高克重哑粉纸以减少反光。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/gongfang-gongzuo21/600/400" width="600" height="400" loading="lazy" alt="姿态研究工作坊现场教学照片">
+            <div class="news-body">
+              <div class="news-date">2026-11-24</div>
+              <h4>姿态研究工作坊 12 月场次开放，主题为重心与曲线</h4>
+              <p>限额 18 人，含实拍与点评环节，重点讲解站立、倚靠、悬吊三种状态下的曲线调度。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/lengdiao-huichao33/600/400" width="600" height="400" loading="lazy" alt="冷调风格人体摄影作品色彩示意">
+            <div class="news-body">
+              <div class="news-date">2026-11-20</div>
+              <h4>低饱和冷调在人体摄影中回潮，灰绿与暖灰成主流</h4>
+              <p>近期收录作品中约六成采用低饱和色调，高对比黑金风格占比下降，创作者更重视肤色过渡的连续感。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/jishi-lunzhan45/600/400" width="600" height="400" loading="lazy" alt="纪实人体作品讨论会现场照片">
+            <div class="news-body">
+              <div class="news-date">2026-11-16</div>
+              <h4>纪实人体讨论会：皮肤修饰的边界在哪里</h4>
+              <p>围绕毛孔、疤痕与晒痕的保留程度展开，多数观点认为完全修饰与完全保留之间仍需按主题判断。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/zonghe-suoyin07/600/400" width="600" height="400" loading="lazy" alt="年度作品集索引归档界面示意">
+            <div class="news-body">
+              <div class="news-date">2026-11-12</div>
+              <h4>2026 年度作品集索引开放预登记，双维度归类</h4>
+              <p>按光位与题材两个维度建立交叉索引，便于横向比较同类作品，首批收录 240 组组照。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 榜单 -->
+      <section class="block" id="ranking">
+        <div class="block-head">
+          <h2>本周作品热度榜</h2>
+          <div class="sub">按查阅与收藏统计</div>
+        </div>
+        <div class="rank">
+          <div class="rank-item"><span class="rank-no">1</span><div class="rank-name">《侧光边界》<small>林砚舟 · 光影塑形</small></div><span class="rank-val">12840</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><div class="rank-name">《不修饰的皮肤》<small>苏黎 · 纪实人体</small></div><span class="rank-val">10927</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><div class="rank-name">《水面之下》<small>沈栀 · 环境人体</small></div><span class="rank-val">9635</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><div class="rank-name">《颗粒与体温》<small>何岸 · 胶片拍摄</small></div><span class="rank-val">8721</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><div class="rank-name">《肩线与锁骨》<small>周砚 · 抽象局部</small></div><span class="rank-val">7904</span></div>
+          <div class="rank-item"><span class="rank-no">6</span><div class="rank-name">《重心与曲线》<small>秦屿 · 姿态研究</small></div><span class="rank-val">7118</span></div>
+        </div>
+      </section>
+
+      <!-- 11 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2>延伸方向与相关主题</h2>
+        </div>
+        <div class="rec-tags">
+          <a href="#deepdive">反光板高光控制</a>
+          <a href="#featured">中画幅胶片拍摄</a>
+          <a href="#featured">水面介质实验</a>
+          <a href="#guide">姿态重心调度</a>
+          <a href="#featured">局部截断取景</a>
+          <a href="#news">人体摄影画册</a>
+          <a href="#deepdive">低饱和色调处理</a>
+          <a href="#featured">自然光纪实人体</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="sidebar-right">
+      <div class="panel">
+        <div class="side-head">热门条目</div>
+        <div class="hot-list">
+          <a href="#featured"><i>1</i><span>侧光边界 · 林砚舟组照</span></a>
+          <a href="#featured"><i>2</i><span>不修饰的皮肤 · 苏黎纪实系列</span></a>
+          <a href="#featured"><i>3</i><span>水面之下 · 沈栀环境人体集</span></a>
+          <a href="#featured"><i>4</i><span>颗粒与体温 · 何岸胶片集</span></a>
+          <a href="#featured"><i>5</i><span>肩线与锁骨 · 周砚局部特写</span></a>
+          <a href="#featured"><i>6</i><span>重心与曲线 · 秦屿姿态研究</span></a>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="side-head">最新资讯</div>
+        <div class="mini-news">
+          <a href="#news">
+            <img src="https://picsum.photos/seed/zhanlan-dongji12/600/400" width="56" height="56" loading="lazy" alt="光与肌肤冬季特展布展照片">
+            <span><span class="t">冬季特展公布 24 位参展创作者</span><span class="d">12-02</span></span>
+          </a>
+          <a href="#news">
+            <img src="https://picsum.photos/seed/huace-jiaopian08/600/400" width="56" height="56" loading="lazy" alt="中画幅胶片人体摄影画册内页">
+            <span><span class="t">《颗粒与体温》画册开放预售</span><span class="d">11-28</span></span>
+          </a>
+          <a href="#news">
+            <img src="https://picsum.photos/seed/gongfang-gongzuo21/600/400" width="56" height="56" loading="lazy" alt="姿态研究工作坊现场教学照片">
+            <span><span class="t">姿态研究工作坊 12 月场次开放</span><span class="d">11-24</span></span>
+          </a>
+          <a href="#news">
+            <img src="https://picsum.photos/seed/lengdiao-huichao33/600/400" width="56" height="56" loading="lazy" alt="冷调风格人体摄影作品色彩示意">
+            <span><span class="t">低饱和冷调在人体摄影中回潮</span><span class="d">11-20</span></span>
+          </a>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="side-head">本期专题</div>
+        <p style="font-size:13px;color:var(--text-dim);margin:0">「肌肤与光的边界」收录 9 组低照度实拍案例，附完整灯位图与色温记录。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="全裸美体 返回顶部">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="#8a63a8" stroke-width="1.6"/>
+            <path d="M20 9c5.5 3.6 8.6 8.4 8.6 13.4 0 4.4-3.8 8-8.6 8s-8.6-3.6-8.6-8C11.4 17.4 14.5 12.6 20 9z" fill="none" stroke="#c9a3e0" stroke-width="1.5"/>
+            <circle cx="20" cy="20.4" r="3.4" fill="#e0b48c" opacity=".85"/>
+          </svg>
+          <span class="brand-name">全裸<span>美体</span></span>
+        </a>
+        <p>以人体线条、光影与肌肤质感为核心的艺术摄影专题，收录作品集、创作者档案与拍摄技法解析。</p>
+      </div>
+      <div class="foot-col">
+        <h5>浏览</h5>
+        <ul>
+          <li><a href="#featured">精选作品集</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#categories">题材分类</a></li>
+          <li><a href="#ranking">作品热度榜</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>研读</h5>
+        <ul>
+          <li><a href="#deepdive">布光与构图解析</a></li>
+          <li><a href="#guide">观看与收藏路径</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">观者评论</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>资讯</h5>
+        <ul>
+          <li><a href="#news">展览与出版</a></li>
+          <li><a href="#related">延伸方向</a></li>
+          <li><a href="#overview">领域概览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 全裸美体 · 人体艺术摄影专题站</span>
+      <span>作品数据为站内收录示例，版权归各创作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 频道索引高亮：滚动时同步当前板块
+  var links = document.querySelectorAll('.chan-list a');
+  var map = {};
+  links.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) map[id] = a;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(l){ l.classList.remove('active'); });
+          var a = map[e.target.id];
+          if(a) a.classList.add('active');
+        }
+      });
+    },{rootMargin:'-140px 0px -60% 0px',threshold:0});
+    Object.keys(map).forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+                                                            </html>
